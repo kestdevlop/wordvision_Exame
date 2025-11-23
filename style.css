@@ -1,0 +1,134 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-align: justify;
+    font-family: Arial, Helvetica, sans-serif;
+}
+/* inicio da nav */
+nav{
+    background-color: rgba(13, 13, 39, 0.765);
+    background-attachment: fixed;
+}
+ul{
+    font-size: 17px;
+    color: #fff;
+}
+/* parte2 */
+.parte2{
+    background-color: rgb(27, 26, 84);
+    text-align: center;
+    padding:10vh;
+}
+.parte2, h3 p{
+    text-align: center;
+    color: #fff;
+}
+/* inicio parte 3 */
+.parte3{
+    background-color: rgb(19, 19, 50);
+    text-align:center;
+    place-items: center;
+    align-items: center;
+}
+.parte3 .card, img{
+    border-radius: 10px;
+    background: rgb(25, 25, 25);
+    color: rgb(255, 255, 255);
+    cursor: pointer;
+}
+.parte4{
+    text-align:center;
+  
+}
+/* inicio nparte 4 */
+.parte4 .card, img{
+    border-radius: 10px;
+    background:rgb(19, 19, 50);
+    color: rgb(255, 255, 255);
+    cursor: pointer;
+    padding:10px;
+}
+/* inicio de parte5 */
+.parte5{
+background-color: rgb(158, 125, 63);
+padding:50px;
+text-align: center;
+border-radius: 15px;
+}
+/* incio de parte 6 */
+.parte6{
+    background-image: url(DESPORTO/5.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    width: 100%;
+
+}
+/* inici de parte 7 */
+.parte7{
+    background-color: rgba(0, 0, 66, 0.484);
+    width: 100%;
+    padding:10vh;
+    color: #fff;
+    align-items: center;
+    justify-content: center;
+    place-items: center;
+    display: flex;
+    position: relative;
+}
+/* parte degrade */
+section {
+width: 100%;
+height: 50vh;
+background: linear-gradient(to right, red, orange, green, blue );
+background-size: 500%;
+display: flex;
+align-items: center;
+justify-content: center;
+animation-name: degrade;
+animation-duration: 3s;
+animation-timing-function: ease-in-out;
+animation-direction: alternate;
+animation-iteration-count: infinite;
+color:#fff;
+}
+
+@keyframes degrade { 
+0% {
+    background-position-x: 0%;
+}
+
+100% {
+    background-position-x: 100%;
+}
+}
+/* programas */
+.programas{
+    color: #fff;
+}
+/* tabela */
+thead {
+    background: rgba(182, 175, 175, 0.614);
+}
+tbody {
+    background-color: rgb(223, 223, 223);
+    color: #000000;
+}
+/* iniciod de footer */
+footer{
+    background-image: url(INTERNACIONAL/1.jpeg);
+    width: 100%;
+    background-position: center;
+    background-size: cover;
+    color: #fff;
+}
+.cor4{
+    background-color: rgba(23, 9, 54, 0.872);
+    width: 100%;
+}
+img{
+    background-size: cover;
+    background-position: center;
+}
